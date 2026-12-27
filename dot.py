@@ -3,7 +3,7 @@ import cv2
 import numpy as np
 import pygame
 
-IMAGE = "kr.png"   # your image, in the same folder as this file
+IMAGE = "ai.png"   # your image, in the same folder as this file
 HEIGHT = 900               # window height (lower it for small screens)
 SS = 2                     # draw at 2x size, then shrink: smooth edges and motion
 
